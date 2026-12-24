@@ -1,0 +1,62 @@
+{
+  "schema_version": 2,
+  "smcubes_standard": "2.0",
+  "modules": [
+    {
+      "module_id": "freebird.reference-output-layer.f-15-00-b",
+      "version": "v1.3.0",
+      "path": ".",
+      "dependency_types": {
+        "references": [
+          "freebird.reference-definition-extensions.shared",
+          "freebird.reference-definitions.shared",
+          "freebird.report-template.f-15-00-b"
+        ],
+        "derived_from": [
+          "freebird.report-template.f-15-00-b",
+          "freebird.semantic-integrations.f-15-00-b"
+        ]
+      }
+    },
+    {
+      "module_id": "freebird.reference-definition-extensions.shared",
+      "version": "v1.3.0",
+      "source": {
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-definition-extensions.shared",
+        "branch": "v1.3.0",
+        "commit": "36716f8864a920074fe603e302552fb113d79745",
+        "path": "."
+      }
+    },
+    {
+      "module_id": "freebird.reference-definitions.shared",
+      "version": "v1.3.0",
+      "source": {
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-definitions.shared",
+        "branch": "v1.3.0",
+        "commit": "7dff279229ecbe84f5ff60ba61ce6ea1a0a47d92",
+        "path": "."
+      }
+    },
+    {
+      "module_id": "freebird.report-template.f-15-00-b",
+      "version": "v1.3.0",
+      "source": {
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.report-template.f-15-00-b",
+        "branch": "v1.3.0",
+        "commit": "a2830b2906b5f43510210eb6473c53f08208ad89",
+        "path": "."
+      }
+    },
+    {
+      "module_id": "freebird.semantic-integrations.f-15-00-b",
+      "version": "v1.3.0",
+      "source": {
+        "repository_url": "https://github.com/FreeBIRDHub/freebird.semantic-integrations.f-15-00-b",
+        "branch": "v1.3.0",
+        "commit": "479100d2494728b45f9d4ce66c74f4bed5d455ec",
+        "path": "."
+      }
+    }
+  ]
+}
